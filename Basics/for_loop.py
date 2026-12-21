@@ -1,0 +1,2 @@
+for idx in range(1,11):
+    print(idx)

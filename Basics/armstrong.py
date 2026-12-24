@@ -1,12 +1,12 @@
 num = int(input("Enter a number: "))
-sum , original = 0 , num
-
+total , original = 0 , num
+power = len(str(original))
 while(num > 0):
     rem = num % 10
-    sum += rem ** len(str(original))
+    total += rem ** power
     num //= 10
-print(sum)
-if(original == sum):
+print(total)
+if(original == total):
     print("Number is armstrong")    
 else:
     print("Number is not armstrong")

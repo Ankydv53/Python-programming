@@ -7,6 +7,6 @@ while(num > 0):
     rev = rev * 10 + rem
 
 if(original == rev):
-    print("NUmber is palindrome")   
+    print("Number is palindrome")   
 else:
-    print("NUmber is not palindrome")     
+    print("Number is not palindrome")     

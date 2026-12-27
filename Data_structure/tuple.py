@@ -10,3 +10,5 @@ for i in tup:
 print("\n",tup[0:3])
 
 print("print(tup.index(4))=",tup.index(4))
+
+print("print(tup.count(4))=",tup.count(4))
